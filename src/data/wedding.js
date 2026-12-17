@@ -17,7 +17,7 @@ export const WEDDING_DATA = {
   customMusicUrl: '/wedding-music.mp3?v=3',
   contacts: [
     { name: 'Arshad Ali', phones: ['03014370342'] },
-    { name: 'Ahsan Javaid', phones: ['03036663223', '03224136390'] },
+    { name: 'Ahsan Javaid', phones: ['03036663223'] },
     { name: 'Mohsin Bhutta', phones: ['03201010167'] },
     { name: 'M. AbuBakar', phones: ['03206235743'] },
   ],
@@ -46,11 +46,11 @@ export const WEDDING_DATA = {
       subtitle: 'Nikah & Rukhsati',
       day: 'Saturday',
       date: '2 January 2027',
-      isoStart: '20270102T113000',
+      isoStart: '20270102T120000',
       isoEnd: '20270102T160000',
       accent: 'barat',
       schedule: [
-        { label: 'Sehrabandi (at Home)', time: '11:30 AM' },
+        { label: 'Sehrabandi (at Home)', time: '12:00 PM' },
         { label: 'Departure', time: '12:30 PM' },
         { label: 'Lunch', time: '2:00 PM' },
       ],
